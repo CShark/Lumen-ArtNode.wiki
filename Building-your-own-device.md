@@ -12,7 +12,11 @@ In addition you'll need:
 - 9x M2 countersink screws, length 15mm together with 9 nuts for said screws
 - An acrylic window with dimensions 25x15mm for the display
 - A spacer with length 6mm, which fits an M2-screw
-- A case. The board was designed for a `TEKO TEKAL 31.29`-case, but any case which can take 100x100mm pcbs should work
+
+### Case
+The board was designed for a `TEKO TEKAL 31.29`-case, where the PCB fits nicely into the lowest slot. The PCB should fit into any case designed for eurocards (100x100mm), the height should be at least 45-50mm to accomodate the connectors. It is exceptionally hard to find eurocard-cases though or one with the inner dimensions given. A case that fits this PCB should have a width of around 105-106mm.
+
+Larger cases also work without problem, you can screw the PCB into some standoffs using the four provided holes in the PCB for this purpose. The standoffs can be hot-glued to the case I guess.
 
 # Assembly
 ## PCB
