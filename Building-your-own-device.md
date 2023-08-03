@@ -1,3 +1,5 @@
+Some keypoints for building your own device. It'll cost around 90€ / $100 and take ~6 hours to assemble start to finish.
+
 # Get the parts
 ## PCB
 Download the two PCB zip files for the mainboard and the display-subboard. They contain the exported pcb data for the fab. Head over to [jlcpcb.com](https://jlcpcb.com) and upload both zip files and order the boards.
@@ -31,3 +33,4 @@ There are exact measurements for the cover in the CAD-folder and an SVG-template
 If you don't have a CNC, you can also use a drillpress for most things and just print the SVG and use it as a template.
 
 # Flashing
+To flash the initial image, but the device into DFU-Mode using the jumper. Connect the board to your PC and use the STM32CubeProgrammer to flash the firmware. Then put the jumper back onto its default position (square).
