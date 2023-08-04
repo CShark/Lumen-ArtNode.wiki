@@ -26,6 +26,7 @@ Some tips for assembling the PCB:
 - Start with the USB-C connector, it is the hardest one. Use flux, a fine tip and little solder and try to go pin by pin, it is doable once you get the hang of it
 - The μC is the second hardest thing, but pretty easy in comparision
 - After that just go from small to large
+- Take care of the dip-switch orientation. On should be where the dot is, otherwise the labels on the PCB will be reversed
 
 ## Cover
 There are exact measurements for the cover in the CAD-folder and an SVG-template for \<generic CAD software\> if you have access to a CNC-machine. Both templates are from the **inside** of the case. For the backpanel, \[0,0\] is the center of the cover. For the frontpanel, \[0,0\] is at the inner large corner of the pcb right beside the USB-connector. To align the cutout, put the pcb inside the case, put the cover on and with a pen, trace where that corner meets the cover.
